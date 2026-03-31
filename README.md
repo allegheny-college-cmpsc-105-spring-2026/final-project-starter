@@ -161,9 +161,8 @@ Save again. At this stage, your pages settings should look like those shown in t
 
 4. Check your GitHub Actions builds until your website URL is activated!
 
-5. Finally, paste your public URL into the Discord Thread for final urls.
+5. Finally, paste your public URL Here:
 
-    It should have your GitHub username at the end:
-    https://allegheny-college-cmpsc-105-spring-2025.github.io/final-project-emgraber/
+    **TODO**
 
 6. Now you can click on the `final_project_starter.ipynb` to get started
