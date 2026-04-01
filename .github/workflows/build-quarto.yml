@@ -39,7 +39,7 @@ jobs:
           python -m venv venv
           source venv/bin/activate
           python -m pip install --upgrade pip
-          pip install pandas numpy matplotlib jupyter scipy seaborn
+          pip install pandas numpy matplotlib jupyter scipy seaborn ipywidgets
 
       # 4. Setup Quarto
       - name: Setup Quarto
