@@ -6,7 +6,7 @@ Thursday, 2 April 2026
 
 ## Due
 
-Tuesday, 5 May 2026 by 5:00 PM (Exam Code K)
+Tuesday, 30 April 2026 by 4:15 PM (Exam Code K)
 
 ![logo](graphics/final.jpg)
 
